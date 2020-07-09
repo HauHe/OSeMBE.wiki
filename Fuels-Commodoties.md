@@ -1,17 +1,17 @@
-Bio fuel (BF),  
-Biomass (BM),  
-Coal (CO),  
-Electricity (EL),  
-Electricity 1 (E1),  
-Electricity 2 (E2),  
-Geothermal (GO),  
-Heavy fuel oil (HF),  
-Hydro (HY),  
-Natural gas (NG),  
-Nuclear (NU),  
-Ocean (OC),  
-Oil (OI),  
-Sun (SO),  
-Uranium (UR),  
-Waste (WS),  
-Wind (WI)
+BF - Bio fuel  
+BM - Biomass  
+CO - Coal  
+EL - Electricity  
+E1 - Electricity 1  
+E2 - Electricity 2  
+GO - Geothermal  
+HF - Heavy fuel oil  
+HY - Hydro  
+NG - Natural gas  
+NU - Nuclear  
+OC - Ocean  
+OI - Oil  
+SO - Sun  
+UR - Uranium  
+WI - Wind  
+WS - Waste  
