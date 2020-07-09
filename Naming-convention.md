@@ -4,7 +4,7 @@ Technologies in OSeMBE are named according to the following structure:
 |---------|-----------|------------------------------|--------------|-----|------|-----|-----------------|
 | Country | Commodity | Technology/connected country | Energy level | Age | Size | --> | Technology name |
 
-The country codes are available under 'Countries covered'. The energy level is either P if a primary energy commodity is the output, or F if final electricity is the output, I indicates an import
+The country codes are available under [Countries covered](https://github.com/HauHe/OSeMBE/wiki/Countries-covered). The energy level is either P if a primary energy commodity is the output, or F if final electricity is the output, I indicates an import
 technology, and X an extraction or generation technology.
 ## Fuels
 Commodities in OSeMBE are named according to the following structure:
